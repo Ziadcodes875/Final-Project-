@@ -1,0 +1,50 @@
+
+body {
+    background: linear-gradient(to right, #dbeafe, #f8fafc);
+    font-family: Arial, sans-serif;
+    padding: 25px;
+    min-height: 100vh;
+}
+h1 {
+    text-align: center;
+    color: #243b55;
+    margin-bottom: 25px;
+}
+
+.book-cover {
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.list-group-item {
+    padding: 15px;
+    margin-bottom: 5px;
+}
+
+.list-group-item:hover {
+    background-color: #e3efff;
+}
+
+a {
+    color: #2457a7;
+}
+
+p {
+    font-size: 16px;
+}
+h1 {
+    background-color: #243b55;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.list-group-item {
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
