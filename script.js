@@ -77,17 +77,17 @@ async function loadBookDetails() {
     const jsonResult = JSON.parse(result);
     const bookDetails = jsonResult.data;
     const bookcoverElement = document.getElementById('book-cover');
-    bookcoverElement.src = bookDetails.cover
+    bookcoverElement.src = bookdetails.cover
     const titleElement = document.getElementById('title');
     const authorElement = document.getElementById('author');
 
 
-    titleElement.innerHTML = `<p>${bookDetails.title}</p>`;
-    authorElement.innerHTML = `<p>${bookDetails.authors[0].name}</p>`;
+    titleElement.innerHTML = `<p>${bookdetails.title}</p>`;
+    authorElement.innerHTML = `<p>${bookdetails.authors[0].name}</p>`;
     const publishDateElement = document.getElementById('publish-date');
-publishDateElement.textContent = bookDetails.first_published || 'N/A';
+publishDateElement.textContent = bookdetails.first_published || 'N/A';
 
-	console.log(bookDetails);
+	console.log(bookdetails);
 }catch (error) {
     console.error(error);
     document.getElementById('book-details').textContent = 'Failed to load book details. Please try again later.';   
