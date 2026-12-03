@@ -28,7 +28,7 @@ async function loadBooks(params) {
         const li = document.createElement('li');
        li.className = 'list-group-item';
         const a = document.createElement('a');
-        a.href = `bookdetails.html?id=${book.id}`;
+        a.href = `bookDetails.html?id=${book.id}`;
         a.textContent = book.title;
         li.appendChild(a);
         bookList.appendChild(li);
@@ -77,17 +77,17 @@ async function loadBookDetails() {
     const jsonResult = JSON.parse(result);
     const bookDetails = jsonResult.data;
     const bookcoverElement = document.getElementById('book-cover');
-    bookcoverElement.src = bookdetails.cover
+    bookcoverElement.src = bookDetails.cover
     const titleElement = document.getElementById('title');
     const authorElement = document.getElementById('author');
 
 
-    titleElement.innerHTML = `<p>${bookdetails.title}</p>`;
-    authorElement.innerHTML = `<p>${bookdetails.authors[0].name}</p>`;
+    titleElement.innerHTML = `<p>${bookDetails.title}</p>`;
+    authorElement.innerHTML = `<p>${bookDetails.authors[0].name}</p>`;
     const publishDateElement = document.getElementById('publish-date');
-publishDateElement.textContent = bookdetails.first_published || 'N/A';
+publishDateElement.textContent = bookDetails.first_published || 'N/A';
 
-	console.log(bookdetails);
+	console.log(bookDetails);
 }catch (error) {
     console.error(error);
     document.getElementById('book-details').textContent = 'Failed to load book details. Please try again later.';   
