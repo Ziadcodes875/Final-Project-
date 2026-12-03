@@ -28,7 +28,7 @@ async function loadBooks(params) {
         const li = document.createElement('li');
        li.className = 'list-group-item';
         const a = document.createElement('a');
-        a.href = `bookDetails.html?id=${book.id}`;
+        a.href = `bookdetails.html?id=${book.id}`;
         a.textContent = book.title;
         li.appendChild(a);
         bookList.appendChild(li);
